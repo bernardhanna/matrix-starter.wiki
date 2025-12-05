@@ -234,25 +234,20 @@ In the Git settings in Plesk:
 * The site **document root** is usually something like:
 
   ```text
-  /var/www/vhosts/matrix-test.com/project.s1.matrix-test.com/httpdocs
+/project.s1.matrix-test.com/wp-content/themes/matrix-starter/
   ```
-
-* Set the **deploy path** (relative to document root) to your theme folder, e.g.:
-
-  ```text
-  wp-content/themes/matrix-starter
   ```
 
   or, if you renamed the theme folder:
 
   ```text
-  wp-content/themes/kes
+ /project.s1.matrix-test.com/wp-content/themes/kes
   ```
 
 Plesk will then deploy your project theme repo into:
 
 ```text
-/var/www/vhosts/matrix-test.com/project.s1.matrix-test.com/httpdocs/wp-content/themes/<theme-folder>
+/project.s1.matrix-test.com/httpdocs/wp-content/themes/<theme-folder>
 ```
 
 ---
