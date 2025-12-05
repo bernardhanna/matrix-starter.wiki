@@ -253,13 +253,29 @@ Plesk will then deploy your project theme repo into:
 
 ### 5.4 Configure Webhook (if using auto-deploy)
 
-If Plesk gives you a **Webhook URL**:
+## Where to find the Payload URL in Plesk
+
+On the Plesk side:
+
+1. Log into **Plesk**.
+2. Go to **Websites & Domains**.
+3. Click the domain/subdomain:
+   `paul-tobin.s1.matrix-test.com`
+4. Click **Git**.
+5. Click the repo you set up (the little card with branch + path).
+6. In the repo settings screen, look for something labelled like:
+
+   * **“Webhook URL”**
+   * **“URL to trigger pulling from the repository”**
+   * **“Use this URL in your remote Git hosting for webhooks”**
+
+## SET UP WEBHOOK IN GITHUB
 
 1. In GitHub, go to your **project repo** (e.g. `bernardhanna/kes`).
 2. Go to **Settings → Webhooks → Add webhook**.
 3. Set:
 
-   * **Payload URL**: the URL from Plesk.
+   * **Payload URL**: the URL from Plesk EG:https://upbeat-hugle.164-92-198-42.plesk.page:8443/modules/git/public/web-hook.php?uuid=779c6b01-4c62-6e1b-b3a8-02d9c42ab62d 
    * **Content type**: `application/json`.
    * **Events**: “Just the push event”.
 4. Save.
