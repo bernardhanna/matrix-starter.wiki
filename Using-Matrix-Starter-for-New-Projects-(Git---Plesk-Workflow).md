@@ -231,12 +231,11 @@ Plesk may display a **webhook URL** – keep it handy if GitHub needs it.
 
 In the Git settings in Plesk:
 
-* The site **document root** is usually something like:
+* The site **document root** is usually:
 
-  ```text
-/project.s1.matrix-test.com/wp-content/themes/matrix-starter/
-  ```
-  ```
+```text
+/project.s1.matrix-test.com/httpdocs/wp-content/themes/matrix-starter
+```
 
   or, if you renamed the theme folder:
 
