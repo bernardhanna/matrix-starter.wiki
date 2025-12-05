@@ -1,13 +1,4 @@
 
-
-* how to spin up a new project repo based on it
-* how to keep `matrix-starter` as `upstream`
-* how to deploy that project via Plesk
-
-Here’s a version written specifically for `matrix-starter` (no abstract “base theme” language).
-
----
-
 # Using Matrix Starter for New Projects (Git + Plesk Workflow)
 
 This document explains how to:
