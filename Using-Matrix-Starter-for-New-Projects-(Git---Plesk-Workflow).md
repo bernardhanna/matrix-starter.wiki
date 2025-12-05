@@ -43,10 +43,10 @@ The idea is:
 Pick a local folder name that matches the project:
 
 ```bash
-cd ~/Sites   # or wherever you keep projects
+cd ~/public/wp-content/theme   # or wherever you keep projects
 
-git clone https://github.com/bernardhanna/matrix-starter.git project-theme
-cd project-theme
+git clone https://github.com/bernardhanna/matrix-starter.git 
+cd matrix-starter
 ```
 
 At this point:
